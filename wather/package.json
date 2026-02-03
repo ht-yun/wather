@@ -1,0 +1,19 @@
+{
+  "name": "water-reminder",
+  "version": "1.0.0",
+  "description": "微信小程序喝水提醒应用",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni-app dev",
+    "build": "uni-app build"
+  },
+  "dependencies": {
+  },
+  "keywords": [
+    "uni-app",
+    "wechat-miniprogram",
+    "water-reminder"
+  ],
+  "author": "",
+  "license": "MIT"
+}

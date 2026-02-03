@@ -1,0 +1,115 @@
+
+.container.data-v-3b6eb0a6 {
+  padding: 20rpx;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+.chart-selector.data-v-3b6eb0a6 {
+  display: flex;
+  gap: 10rpx;
+  margin-bottom: 20rpx;
+}
+.chart-type-button.data-v-3b6eb0a6 {
+  flex: 1;
+  background-color: #ffffff;
+  color: #666666;
+  font-size: 24rpx;
+  padding: 15rpx;
+  border-radius: 16rpx;
+  border: 1rpx solid #f0f0f0;
+}
+.chart-type-button.active.data-v-3b6eb0a6 {
+  background-color: #4CAF50;
+  color: #ffffff;
+  border-color: #4CAF50;
+}
+.chart-container.data-v-3b6eb0a6 {
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  height: 400rpx;
+}
+.records-list.data-v-3b6eb0a6 {
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.list-title.data-v-3b6eb0a6 {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.day-record-item.data-v-3b6eb0a6 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.day-record-item.data-v-3b6eb0a6:last-child {
+  border-bottom: none;
+}
+.day-info.data-v-3b6eb0a6 {
+  flex: 1;
+}
+.day-date.data-v-3b6eb0a6 {
+  font-size: 24rpx;
+  font-weight: 500;
+  color: #333333;
+  display: block;
+}
+.day-week.data-v-3b6eb0a6 {
+  font-size: 20rpx;
+  color: #666666;
+  display: block;
+  margin-top: 4rpx;
+}
+.day-stats.data-v-3b6eb0a6 {
+  text-align: right;
+}
+.day-amount.data-v-3b6eb0a6 {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #4CAF50;
+  display: block;
+}
+.day-count.data-v-3b6eb0a6 {
+  font-size: 20rpx;
+  color: #666666;
+  display: block;
+  margin-top: 4rpx;
+}
+
+/* 深色模式适配 */
+@media (prefers-color-scheme: dark) {
+.container.data-v-3b6eb0a6 {
+    background-color: #1a1a1a;
+}
+.chart-type-button.data-v-3b6eb0a6 {
+    background-color: #2a2a2a;
+    border-color: #3a3a3a;
+    color: #cccccc;
+}
+.chart-container.data-v-3b6eb0a6,
+  .records-list.data-v-3b6eb0a6 {
+    background-color: #2a2a2a;
+    box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.3);
+}
+.list-title.data-v-3b6eb0a6,
+  .day-date.data-v-3b6eb0a6 {
+    color: #ffffff;
+}
+.day-week.data-v-3b6eb0a6,
+  .day-count.data-v-3b6eb0a6 {
+    color: #999999;
+}
+.day-record-item.data-v-3b6eb0a6 {
+    border-bottom-color: #3a3a3a;
+}
+}
+

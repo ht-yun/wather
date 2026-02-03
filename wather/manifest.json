@@ -1,0 +1,44 @@
+{
+    "name" : "喝水提醒",
+    "appid" : "__UNI__0F47233",
+    "description" : "帮助用户养成规律喝水的习惯",
+    "versionName" : "1.0.0",
+    "versionCode" : "1",
+    "transformPx" : true,
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "app-plus" : {
+        "usingComponents" : true
+    },
+    "mp-weixin" : {
+        "appid" : "wxaf8a8ff963b4fca0",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "quickapp" : {
+        "packageName" : "",
+        "appid" : "",
+        "vendor" : "",
+        "versionName" : "1.0.0",
+        "versionCode" : "1",
+        "minSdkVersion" : "1037",
+        "icon" : "/static/logo.png",
+        "features" : [
+            {
+                "name" : "system.prompt"
+            }
+        ]
+    },
+    "h5" : {
+        "usingComponents" : true
+    },
+    "plugins" : {
+        "push" : {
+            "version" : "1.0.0",
+            "provider" : ""
+        }
+    }
+}
